@@ -25,7 +25,6 @@ body {
 span {
   color:brown;
   font-size: 125px;
-  font-family: Cursed Timer ULiL;
   margin-bottom: -25px;
 }
 
@@ -69,4 +68,8 @@ button {
 #reset-btn {
   width: 100px;
   margin-top: 50px;
+}
+
+@font-face {
+  src: url(./font/CursedTimerUlil-Aznm.ttf)
 }
