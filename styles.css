@@ -1,6 +1,6 @@
 body {
   background-color:#1B244A ;
-  font-family: "CursedTimer"
+  font-family: "CursedTimer";
 }
 
 .flex-box {
@@ -72,6 +72,6 @@ button {
 }
 
 @font-face {
-  font-family: "CursedTimer"
+  font-family: "CursedTimer";
   src: url(./font/CursedTimerUlil-Aznm.ttf)
 }
