@@ -1,0 +1,72 @@
+body {
+  background-color:#1B244A ;
+}
+
+.flex-box {
+  display: flex;
+  justify-content: space-around;
+}
+
+.heading {
+  color: #EEEEEE;
+  font-size:  35px;
+}
+
+.scoreboard {
+  background-color: #080001;
+  height: 150px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -25px;
+}
+
+span {
+  color:brown;
+  font-size: 125px;
+  font-family: Cursed Timer ULiL;
+  margin-bottom: -25px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  width: 200px;
+}
+
+button {
+  height: 50px;
+  width: 50px;
+  font-family: Cursed Timer ULiL;
+  font-size: 20px;
+  color: #9AABD8;
+  background-color: #1B244A;
+  border-color: #9AABD8;
+  border-radius: 5px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.reset {
+  display: flex;
+  justify-content: center;
+}
+
+#reset-btn {
+  width: 100px;
+  margin-top: 50px;
+}

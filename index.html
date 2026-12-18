@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="flex-box">
+            <div class="left-column">
+              <h2 class="heading">HOME</h2>
+            <div class="scoreboard">
+              <span id="home-score">0</span>
+            </div>
+              <div class="button-group">
+                <button onclick="homeOne()">+1</button>
+                <button onclick="homeTwo()">+2</button>
+                <button onclick="homeThree()">+3</button>
+              </div>
+          </div>
+
+          <div class="right-column">
+              <h2 class="heading">AWAY</h2>
+            <div class="scoreboard">
+              <span id="away-score">0</span>
+            </div>
+              <div class="button-group">
+                <button onclick="awayOne()">+1</button>
+                <button onclick="awayTwo()">+2</button>
+                <button onclick="awayThree()">+3</button>
+              </div>
+          </div>
+    </div>
+    <div class="reset">
+      <button onclick="reset()" id="reset-btn">RESET</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
